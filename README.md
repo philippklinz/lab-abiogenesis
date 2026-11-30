@@ -4,6 +4,10 @@
 
 **Website:** https://philippklinz.github.io/lab-abiogenesis/
 
+Die Übersicht gibt es auf [Deutsch](index.html) und [Englisch](en.html). Header, Sprachwahl, Hell-/Dunkelschalter und Karten folgen dem Learning-Labs-Muster. Die sechs Übungen öffnen vorerst auf Deutsch; die englische Übersicht kennzeichnet das an den Links.
+
+Beide Übersichten werden aus `templates/overview.html` und `locales/de.json` / `locales/en.json` gepflegt. `node tools/render-overview.mjs` aktualisiert die fertigen HTML-Dateien und das Favicon. Es gibt keinen erforderlichen Build und keinen Abruf von Übersetzungen zur Laufzeit. Das eigene Membran-Icon liegt in `assets/abiogenesis-mark.svg`.
+
 Die Entstehung des Lebens ist wissenschaftlich nicht vollständig geklärt. Das Labor demonstriert gesicherte *Teilmechanismen*, hypothetische Zusammenhänge und ihre Grenzen — es stellt **keine historische Rekonstruktion** der Entstehung des Lebens dar.
 
 ## Unterlabore
@@ -44,16 +48,19 @@ Weiterführende Übersichten: https://pmc.ncbi.nlm.nih.gov/articles/PMC7281141/ 
 ## Architektur und Qualitätssicherung
 
 - GitHub Pages, **statisch**, HTML/CSS/JavaScript, lokal geschriebenes SVG; keine Konten, Telemetrie oder externen JS-Runtimes.
-- `modern-objectivity.css`: unverändertes vendortes Modern-Objectivity-Referenz-Stylesheet.
+- Die Übersicht verwendet die aktuelle Modern-Objectivity-Referenz unter `vendor/modern-objectivity-overview/`, lokale Liberation-Schriften und `overview.css`. Schriftdateien sind für Deutsch und Englisch als Latin-/Latin-Extended-Subsets enthalten.
+- Die Experimente verwenden weiterhin das unveränderte Referenz-Stylesheet `modern-objectivity.css` im Hauptverzeichnis.
 - `abiogenesis.css`: Grundbühne; `lab02-modules.css`: Layout aller Module 02–06.
 - `chemistry-lab.js`: Einstiegsmodul; `lab02-modules.js`: fünf unabhängige Modellinteraktionen, aktiviert anhand von `body[data-sublab]`.
 - Automatische Browser-QA: `tests/layout-check.mjs` prüft alle HTML-Seiten bei 12 Viewport-Größen (320–1600 px), `tests/modules-check.mjs` testet die Interaktionen in Chromium. Workflow: [Responsive layout checks](https://github.com/philippklinz/lab-abiogenesis/actions/workflows/layout-check.yml).
+- `node tools/render-overview.mjs --check` prüft die veröffentlichten Sprachfassungen gegen ihre Vorlage. `tests/overview-layout.mjs` und `tests/overview-presentation.mjs` prüfen zusätzlich beide Übersichten in Hell/Dunkel, die Sprachwahl, Tastaturbedienung und Nutzung ohne JavaScript. Der Workflow stellt Desktop-/Mobil-Screenshots bereit.
 - Kein Build-Schritt für Besucher. Tests installieren Playwright ausschließlich in GitHub Actions. Reales Experten-Review der Wissenschaftsvermittlung und assistive manuelle Tests bleiben wünschenswert.
 
 ## Weitere Dokumentation
 
 - [LAB-02-Roadmap](docs/LAB-02-ROADMAP.md) — Konzepte, bereits implementierter Umfang, Forschungslücken.
 - [AGENTS.md](AGENTS.md) — wissenschaftliche, architektonische und technische Entwicklungsregeln.
+- [Quellen und Lizenzen](THIRD_PARTY_NOTICES.md) — Herkunft der Stilvorlagen und lokalen Schriftdateien.
 - [GNU GPL v2.0 only](LICENSE) — Lizenz des eigenen Projekts; fremde Forschungsarbeiten werden ausschließlich verlinkt.
 
 **Nachbarlabore:** [LAB 01 – Die frühe Erde](https://philippklinz.github.io/lab-early-earth/) · [LAB 03 – Molekularbiologie](https://philippklinz.github.io/lab-molecular-biology/).
