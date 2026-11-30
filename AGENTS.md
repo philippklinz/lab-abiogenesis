@@ -28,6 +28,16 @@ Präbiotische Chemie, Membranen, Stoffwechsel, Selbstorganisation, erste Informa
 
 All five modules 02–06 use `lab02-modules.js` and `lab02-modules.css`. No third-party runtime code.
 
+### Overview editions
+
+- `index.html` (German) and `en.html` (English) use the Learning Labs overview pattern: original vesicle mark/name, native language menu, appearance toggle and six static topic cards. The experiment pages currently remain German; English links identify that explicitly.
+- Edit `templates/overview.html` and `locales/*.json`, then run `node tools/render-overview.mjs`. The checked-in HTML runs directly; this utility is editorial, never a required site build. It also generates the favicon from `assets/abiogenesis-mark.svg`.
+- The overview uses `overview.css`, `overview.js` and `overview-theme.js`. Its `ao-*` components are separate from the existing `abio-*` experiment stages. Language links preserve the current section and an explicit theme query parameter; no storage, translation API or cross-repository runtime is involved.
+- The exact overview kit is pinned under `vendor/modern-objectivity-overview/` from Modern Objectivity commit `18a78bc5509bf8407600e87c19b5825fbc6cbf63`, `starter/`. Local Liberation Sans, Serif and Mono binaries are unchanged; their CSS declarations are reduced to Latin/Latin Extended for the two current editions. Keep licences and `PROVENANCE.json` accurate if extending these subsets.
+- Header reference: Learning Labs `561fa6acb0b1d154a1f6acd54b314dbb7a405107`; overview pattern: Early Earth `146c2f5f2153eea9e189a1e6270d07f5014470a5`. Keep square UI corners, 44px minimum actions, the existing `#unterlabore` anchor and meaningful wrapping of the brand name on narrow screens.
+- The six experiment pages still use their original root stylesheets and scripts. Do not migrate, translate or modify those experiments as a side effect of overview edits.
+- In addition to the mandatory existing checks below, run `node tools/render-overview.mjs --check`, `node tests/overview-layout.mjs` and `node tests/overview-presentation.mjs`. Review images are produced by `tests/render-overview-previews.mjs`; the existing workflow runs all these checks.
+
 ## Scientific responsibility
 
 Abiogenese ist kein abschließend geklärter Ablauf. Modelle, Hypothesen, Laborexperimente und gesicherte Beobachtungen sichtbar unterscheiden.
@@ -48,7 +58,7 @@ Abiogenese ist kein abschließend geklärter Ablauf. Modelle, Hypothesen, Labore
 
 ## Design direction
 
-Modern Objectivity, as documented in the provisional Apperception Machinery BrandBook:
+Modern Objectivity; the overview uses the current practical kit described above. The existing experiment stages retain the earlier reference:
 - Quiet graphical UI stage; graphite, warm near-white, signal turquoise `#009E98`.
 - Liberation Sans, Liberation Serif, Liberation Mono with fallbacks.
 - Accessibility: responsive layout, keyboard operability, discernible focus, explanatory labels, reduced-motion support.
@@ -75,7 +85,7 @@ Modern Objectivity, as documented in the provisional Apperception Machinery Bran
 
 ## Modern Objectivity implementation
 
-Use the **locally vendored** `modern-objectivity.css` (the v0.1 draft [practical style kit](https://philippklinz.github.io/modern-objectivity-style/), source SHA `c6af71a8688b9001313d19a642e8f308fa463280`). Preserve the vendor stylesheet as an exact copy; make stage-specific changes in the local page styles and prefer `--mo-*` semantic tokens. This is a reference style, **not a universal visual mandate**. Keep the standalone site functioning with no CDN dependencies. If upgrading the kit, compare behavior and update attribution/version notes.
+The **experiment pages** use the locally vendored root `modern-objectivity.css` (the v0.1 draft [practical style kit](https://philippklinz.github.io/modern-objectivity-style/), source SHA `c6af71a8688b9001313d19a642e8f308fa463280`). The overview uses the separately pinned newer kit documented above. Preserve both vendor stylesheets as exact copies; make stage-specific changes in the local page styles and prefer `--mo-*` semantic tokens. This is a reference style, **not a universal visual mandate**. Keep the standalone site functioning with no CDN dependencies. If upgrading the kit, compare behavior and update attribution/version notes.
 
 
 ## LAB 02 V0.1 – implementation contracts

@@ -1,32 +1,53 @@
 <!doctype html>
+<!-- Edited through templates/overview.html and locales/. Serve this HTML directly; no runtime build. -->
 <html lang="de">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f3f8f6">
-<meta name="description" content="LAB 02 – Abiogenese: Vom Molekül zum möglichen Ursprung des Lebens. Interaktive Experimente zu präbiotischer Chemie, Konzentration, Protocellen und Information.">
-<title>Abiogenese — Learning Lab 02</title>
-<link rel="stylesheet" href="modern-objectivity.css">
-<link rel="stylesheet" href="abiogenesis.css">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f7f7"><meta name="description" content="Sechs interaktive Unterlabore zum Ursprung des Lebens: präbiotische Chemie, Molekülbausteine, Protocellen, RNA, Ursprungshypothesen und wissenschaftliche Evidenz."><title>Abiogenese — Learning Lab 02</title><link rel="alternate" hreflang="de" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="icon" href="assets/abiogenesis-favicon.svg" type="image/svg+xml">
+<script src="overview-theme.js"></script>
+<link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+<link rel="stylesheet" href="overview.css">
+<script defer src="overview.js"></script>
 </head>
-<body class="abio">
-<a href="#main" class="abio-skip">Zum Inhalt springen</a>
-<header class="abio-header"><div class="abio-wrap abio-header-inner">
-<a class="abio-brand" href="index.html"><span class="abio-brand-mark" aria-hidden="true">◌</span><span><strong>ABIOGENESE</strong><small>LEARNING LAB / 02</small></span></a>
-<nav class="abio-nav" aria-label="Labor-Navigation"><a href="index.html" aria-current="page">Übersicht</a><a href="01_praebiotische_chemie.html">01 Konzentration</a><a href="02_bausteine.html">02 Moleküle</a><a href="03_protocellen.html">03 Protocellen</a><a href="04_rna_information.html">04 RNA</a><a href="05_hypothesen.html">05 Modelle</a><a href="06_evidenzlabor.html">06 Evidenz</a><a href="https://philippklinz.github.io/lab-early-earth/">LAB 01 ↗</a><a class="abio-home" href="https://philippklinz.github.io/learning-labs/">Alle Labore ↗</a></nav>
-</div></header>
-<main id="main">
-<div class="abio-wrap">
-<section class="abio-hero" aria-labelledby="lab02-title">
-<div>
-<div class="abio-eyebrow">LAB 02 / URSPRUNG DES LEBENS</div>
-<h1 id="lab02-title">Wo endet Chemie?<br><em>Wo beginnt Leben?</em></h1>
-<p class="abio-lead">Aus einfachen Stoffen können komplexe Strukturen entstehen. Aber unter welchen Bedingungen könnte daraus ein System geworden sein, das sich erhält, Information weitergibt und sich verändert?</p>
-<p class="abio-hero-note">Niemand kennt den tatsächlichen historischen Weg zum ersten Leben. Dieses Labor untersucht einzelne chemische Mechanismen und die Möglichkeiten – und Grenzen – der heutigen Forschung.</p>
-<div class="abio-actions"><a class="abio-link-btn" href="01_praebiotische_chemie.html">Lernreise beginnen →</a><a class="abio-link-btn secondary" href="#unterlabore">Unterlabore entdecken</a></div>
-</div>
-<div class="abio-hero-graphic" role="img" aria-label="Symbolische Illustration eines membranartigen Vesikels mit Molekülbausteinen; keine Rekonstruktion einer echten frühen Zelle">
-<div class="abio-graphic-meta"><span>FIG. 002 / SELF-ORGANIZATION</span><span>SCHEMATIC MODEL</span></div>
-<svg viewBox="0 0 510 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<body class="ao-overview"><a class="ao-skip" href="#main">Zum Inhalt springen</a><header class="ao-header" data-theme="dark">
+  <div class="ao-wrap ao-header-inner">
+    <a class="ao-brand" href="index.html" aria-label="Abiogenese – Übersicht">
+      <svg xmlns="http://www.w3.org/2000/svg" class="ao-brand-mark" width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="bevel" aria-hidden="true" focusable="false">
+  <circle cx="22" cy="22" r="18"/>
+  <circle cx="22" cy="22" r="14" stroke="var(--mo-accent, #49d9c6)" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <path d="M17 19L26 17L27 27L19 29" stroke-width="1.5"/>
+  <g stroke="var(--mo-accent, #49d9c6)">
+    <circle cx="16" cy="18" r="2.5"/><circle cx="26" cy="16" r="2"/>
+    <circle cx="28" cy="28" r="2.5"/><circle cx="17" cy="30" r="2"/>
+  </g>
+</svg>
+      <strong class="ao-brand-name">ABIO<wbr>GENESE</strong>
+    </a>
+    <div class="ao-header-tools">
+      <details class="ao-language-menu">
+        <summary class="mo-btn"><span class="mo-sr-only">Sprache wählen · </span>Deutsch<span class="ao-chevron" aria-hidden="true"></span></summary>
+        <nav class="ao-language-options" aria-label="Sprache wählen"><a lang="de" hreflang="de" href="index.html" aria-current="page">Deutsch</a>
+<a lang="en" hreflang="en" href="en.html">English</a></nav>
+      </details>
+      <button type="button" class="mo-btn ao-theme-toggle" aria-label="Dunkle Darstellung" title="Dunkle Darstellung" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="ao-hero-band" data-theme="dark" aria-labelledby="lab02-title">
+  <div class="ao-wrap ao-hero">
+    <div class="ao-hero-copy">
+      <p class="ao-eye">LAB 02 / URSPRUNG DES LEBENS</p>
+      <h1 id="lab02-title">Wo endet Chemie?<br><em>Wo beginnt Leben?</em></h1>
+      <p class="ao-lead">Aus einfachen Stoffen können komplexe Strukturen entstehen. Unter welchen Bedingungen könnte daraus ein System geworden sein, das sich erhält, Information weitergibt und sich verändert?</p>
+      <p class="ao-hero-intro">Der tatsächliche historische Weg zum ersten Leben ist nicht geklärt. Erkunde einzelne chemische Mechanismen, vereinfachte Modelle und die Möglichkeiten und Grenzen heutiger Forschung.</p>
+      <div class="ao-actions"><a class="ao-action primary" href="#unterlabore">Unterlabore entdecken <span aria-hidden="true">↓</span></a><a class="ao-action" href="01_praebiotische_chemie.html" hreflang="de">Konzentration erkunden <span aria-hidden="true">→</span></a></div>
+    </div>
+    <figure class="ao-hero-graphic">
+      <div class="ao-figure-label"><span>FIG. 02 / KOMPARTIMENT</span><span aria-hidden="true">+</span></div>
+      <svg viewBox="0 0 510 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs><radialGradient id="vesicle-fill"><stop offset="0" stop-color="#2d666e" stop-opacity=".24"/><stop offset=".9" stop-color="#347f83" stop-opacity=".47"/><stop offset="1" stop-color="#54a9a3" stop-opacity=".1"/></radialGradient><pattern id="abio-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#a9d7c4" stroke-opacity=".09" fill="none"/></pattern></defs>
 <rect width="510" height="340" fill="url(#abio-grid)"/>
 <circle cx="255" cy="171" r="133" fill="url(#vesicle-fill)" stroke="#72cbbb" stroke-width="12" opacity=".92"/>
@@ -40,69 +61,87 @@
 </g>
 <g fill="#9cc7c1"><circle cx="100" cy="77" r="5"/><circle cx="397" cy="66" r="8"/><circle cx="417" cy="244" r="5"/><circle cx="104" cy="264" r="8"/><circle cx="366" cy="291" r="5"/></g>
 <path d="M144 65l-44-27h-51M377 234l57 34h31" stroke="#a7d5c5" stroke-width="1.3" fill="none"/>
-<text x="49" y="30" font-size="10" font-family="monospace" fill="#a4ccc3">BOUNDARY</text>
-<text x="471" y="286" text-anchor="end" font-size="10" font-family="monospace" fill="#a4ccc3">INSIDE / OUTSIDE</text>
+<text x="49" y="30" font-size="10" font-family="monospace" fill="#a4ccc3">GRENZE</text>
+<text x="471" y="286" text-anchor="end" font-size="10" font-family="monospace" fill="#a4ccc3">INNEN / AUSSEN</text>
 <path d="M26 18h14M26 18v14M470 18h14v14M26 305v14h14M470 319h14v-14" stroke="#8bb8ad" opacity=".65" fill="none"/>
 </svg>
-<div class="abio-graphic-meta"><span>MOLECULES · COMPARTMENT</span><span>NOT A LIVING CELL</span></div>
-</div>
+      <figcaption>Symbolische Illustration eines Vesikels mit Molekülbausteinen.<br>Keine Rekonstruktion einer frühen Zelle.</figcaption>
+    </figure>
+  </div>
 </section>
-</div>
-<section class="abio-section alt" id="unterlabore">
-<div class="abio-wrap">
-<div class="abio-section-title"><div><div class="abio-eyebrow">01 / UNTERLABORE</div><h2>Sechs interaktive Unterlabore.</h2></div><p>Alle sechs Module sind als eigenständige Lernexperimente verfügbar. Sie sind keine gesicherte historische Abfolge der Entstehung des Lebens.</p></div>
-<div class="abio-card-grid">
-<article class="abio-module">
-<div class="abio-module-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true"><path d="M47 26V93h166V26" stroke="#9ccac1" stroke-width="2"/><path d="M49 54H211V92H49Z" fill="#2a7f8a" opacity=".85"/><path d="M49 54H211" stroke="#9de1d4" stroke-width="2"/><g fill="#cae2b8"><circle cx="75" cy="73" r="4"/><circle cx="104" cy="82" r="5"/><circle cx="130" cy="65" r="4"/><circle cx="151" cy="81" r="4"/><circle cx="184" cy="71" r="5"/><circle cx="194" cy="87" r="3"/></g><path d="M225 35v45m-6-9 6 9 6-9" stroke="#d3b695" stroke-width="2"/></svg></div>
-<div class="abio-module-body"><span class="abio-eyebrow">UNTERLABOR 01 / CHEMIE</span><h3>Präbiotische Chemie</h3><p>Warum ist Konzentration wichtig? Verändere die Menge an gelösten Teilchen und das Wasservolumen eines idealisierten Reaktionsraums.</p></div>
-<div class="abio-module-foot"><a href="01_praebiotische_chemie.html">Experiment öffnen ↗</a><span class="abio-tag live">INTERAKTIV</span></div>
+<section class="ao-section alt" id="unterlabore" aria-labelledby="labs-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">01 / SELBST ERKUNDEN</p><h2 id="labs-title">Wähle deine Frage<span class="ao-period">.</span></h2></div><p>Alle sechs Module lassen sich unabhängig nutzen. Sie bilden keine gesicherte historische Abfolge der Entstehung des Lebens.</p></div>
+    <div class="ao-catalog-bar"><span>SECHS INTERAKTIVE UNTERLABORE</span><a href="#grundlagen">Belege, Modelle und offene Fragen <span aria-hidden="true">↓</span></a></div>
+
+    <div class="ao-card-grid"><article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 01</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true" focusable="false"><path d="M47 26V93h166V26" stroke="currentColor" stroke-width="2" /><path d="M49 54H211V92H49Z" fill="currentColor" opacity=".85" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><path d="M49 54H211" stroke="currentColor" stroke-width="2" /><g fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5"><circle cx="75" cy="73" r="4" /><circle cx="104" cy="82" r="5" /><circle cx="130" cy="65" r="4" /><circle cx="151" cy="81" r="4" /><circle cx="184" cy="71" r="5" /><circle cx="194" cy="87" r="3" /></g><path d="M225 35v45m-6-9 6 9 6-9" stroke="currentColor" stroke-width="2" /></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">CHEMIE &amp; KONZENTRATION</p><h3>Präbiotische Chemie</h3><p>Verändere Teilchenmenge und Wasservolumen in einem idealen Konzentrationsmodell. Beobachte, wie sich Verdünnen und Konzentrieren auswirken, und prüfe deine Vorhersage.</p></div>
+  <div class="ao-card-foot"><a href="01_praebiotische_chemie.html" hreflang="de" aria-label="Präbiotische Chemie öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-abiogenesis/blob/main/01_praebiotische_chemie.html" aria-label="Quellcode: Präbiotische Chemie">Source <span aria-hidden="true">↗</span></a></div>
 </article>
-<article class="abio-module">
-<div class="abio-module-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true"><g stroke="#9cc9b9" stroke-width="3"><path d="M47 61L92 35 136 59 179 35 217 63"/><path d="M92 35v-23M136 59v26M179 35v-25"/></g><g stroke="#d7d8aa" stroke-width="2"><circle cx="47" cy="61" r="11" fill="#5a9e96"/><circle cx="92" cy="35" r="12" fill="#e1b78d"/><circle cx="136" cy="59" r="13" fill="#76b9af"/><circle cx="179" cy="35" r="11" fill="#a0c6b7"/><circle cx="217" cy="63" r="12" fill="#d99f8d"/></g></svg></div>
-<div class="abio-module-body"><span class="abio-eyebrow">UNTERLABOR 02 / BAUSTEINE</span><h3>Moleküle &amp; Reaktionen</h3><p>Untersuche Bindungen, Bausteine und chemische Reaktionsbedingungen. Nicht jede Reaktion führt zu einem biologischen Molekül.</p></div>
-<div class="abio-module-foot"><a href="02_bausteine.html">Bausteine untersuchen ↗</a><span class="abio-tag live">INTERAKTIV</span></div>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 02</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="3"><path d="M47 61L92 35 136 59 179 35 217 63" /><path d="M92 35v-23M136 59v26M179 35v-25" /></g><g stroke="currentColor" stroke-width="2"><circle cx="47" cy="61" r="11" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><circle cx="92" cy="35" r="12" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><circle cx="136" cy="59" r="13" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><circle cx="179" cy="35" r="11" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><circle cx="217" cy="63" r="12" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">MOLEKÜLBAUSTEINE</p><h3>Moleküle &amp; Reaktionen</h3><p>Vergleiche vier Molekülklassen als Strukturschemata. Ordne einem Ribonukleotid seine Bestandteile zu und unterscheide Base, Nukleosid und Nukleotid.</p></div>
+  <div class="ao-card-foot"><a href="02_bausteine.html" hreflang="de" aria-label="Moleküle und Reaktionen öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-abiogenesis/blob/main/02_bausteine.html" aria-label="Quellcode: Moleküle und Reaktionen">Source <span aria-hidden="true">↗</span></a></div>
 </article>
-<article class="abio-module">
-<div class="abio-module-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true"><circle cx="130" cy="60" r="42" stroke="#9ee1c9" stroke-width="10" fill="#20515b"/><circle cx="130" cy="60" r="31" stroke="#87b2a2" stroke-width="2" stroke-dasharray="4 6"/><g fill="#d8b692"><circle cx="118" cy="54" r="6"/><circle cx="145" cy="75" r="5"/><circle cx="134" cy="46" r="4"/></g><path d="M41 95h43M178 25h39" stroke="#8cb9ae" stroke-width="1.5"/></svg></div>
-<div class="abio-module-body"><span class="abio-eyebrow">UNTERLABOR 03 / MEMBRANEN</span><h3>Protocellen</h3><p>Wie bilden amphiphile Moleküle Aggregate und Vesikel? Was bedeutet eine Grenze zwischen Innen- und Außenraum?</p></div>
-<div class="abio-module-foot"><a href="03_protocellen.html">Vesikel erkunden ↗</a><span class="abio-tag live">INTERAKTIV</span></div>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 03</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true" focusable="false"><circle cx="130" cy="60" r="42" stroke="currentColor" stroke-width="10" fill="currentColor" fill-opacity=".14" /><circle cx="130" cy="60" r="31" stroke="currentColor" stroke-width="2" stroke-dasharray="4 6" /><g fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5"><circle cx="118" cy="54" r="6" /><circle cx="145" cy="75" r="5" /><circle cx="134" cy="46" r="4" /></g><path d="M41 95h43M178 25h39" stroke="currentColor" stroke-width="1.5" /></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">MEMBRANEN &amp; AUSTAUSCH</p><h3>Protocellen</h3><p>Vergleiche Amphiphile, Mizellen und Vesikel als Schemata. Erkunde die Grenze zwischen innen und außen und verändere den Stoffaustausch in einem vereinfachten Modell.</p></div>
+  <div class="ao-card-foot"><a href="03_protocellen.html" hreflang="de" aria-label="Protocellen öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-abiogenesis/blob/main/03_protocellen.html" aria-label="Quellcode: Protocellen">Source <span aria-hidden="true">↗</span></a></div>
 </article>
-<article class="abio-module">
-<div class="abio-module-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true"><path d="M52 27Q130 89 208 27M52 92Q130 30 208 92" stroke="#8de2cb" stroke-width="4"/><path d="M64 36l12 48M95 47l14 25M135 61l14-2M166 49l17 30M193 33l15 50" stroke="#d7bd95" stroke-width="4"/><g fill="#6ba99d"><circle cx="80" cy="47" r="6"/><circle cx="134" cy="60" r="6"/><circle cx="182" cy="72" r="6"/></g></svg></div>
-<div class="abio-module-body"><span class="abio-eyebrow">UNTERLABOR 04 / INFORMATION</span><h3>RNA &amp; Vererbung</h3><p>Wie könnte sich Information kopieren? Experimentiere später mit Fehlerraten, Stabilität und einfachen Modellpopulationen.</p></div>
-<div class="abio-module-foot"><a href="04_rna_information.html">RNA-Kopien testen ↗</a><span class="abio-tag live">INTERAKTIV</span></div>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 04</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true" focusable="false"><path d="M52 27Q130 89 208 27M52 92Q130 30 208 92" stroke="currentColor" stroke-width="4" /><path d="M64 36l12 48M95 47l14 25M135 61l14-2M166 49l17 30M193 33l15 50" stroke="currentColor" stroke-width="4" /><g fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5"><circle cx="80" cy="47" r="6" /><circle cx="134" cy="60" r="6" /><circle cx="182" cy="72" r="6" /></g></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">KOPIEREN &amp; INFORMATION</p><h3>RNA &amp; Information</h3><p>Gib eine RNA-Vorlage ein, sieh die komplementären Basen und wähle eine Fehlerquote. Vergleiche 100 Modellkopien – ohne eine chemische Replikation zu simulieren.</p></div>
+  <div class="ao-card-foot"><a href="04_rna_information.html" hreflang="de" aria-label="RNA und Information öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-abiogenesis/blob/main/04_rna_information.html" aria-label="Quellcode: RNA und Information">Source <span aria-hidden="true">↗</span></a></div>
 </article>
-<article class="abio-module">
-<div class="abio-module-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true"><path d="M28 60h55l32-34 31 64 26-31h60" stroke="#85d0bc" stroke-width="3"/><g stroke="#c6dfd1" stroke-width="2"><circle cx="28" cy="60" r="10" fill="#326c71"/><circle cx="115" cy="26" r="10" fill="#b78a6f"/><circle cx="146" cy="90" r="10" fill="#8eac9c"/><circle cx="232" cy="60" r="10" fill="#326c71"/></g><path d="M47 96h41M172 25h40" stroke="#80b8ae" stroke-dasharray="4 4"/></svg></div>
-<div class="abio-module-body"><span class="abio-eyebrow">UNTERLABOR 05 / MODELLE</span><h3>Ursprungshypothesen</h3><p>Vergleiche RNA-zentrierte, metabolische und kompartimentbezogene Modelle – mit Befunden, Voraussetzungen und offenen Problemen.</p></div>
-<div class="abio-module-foot"><a href="05_hypothesen.html">Modelle vergleichen ↗</a><span class="abio-tag live">INTERAKTIV</span></div>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 05</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true" focusable="false"><path d="M28 60h55l32-34 31 64 26-31h60" stroke="currentColor" stroke-width="3" /><g stroke="currentColor" stroke-width="2"><circle cx="28" cy="60" r="10" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><circle cx="115" cy="26" r="10" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><circle cx="146" cy="90" r="10" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><circle cx="232" cy="60" r="10" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /></g><path d="M47 96h41M172 25h40" stroke="currentColor" stroke-dasharray="4 4" /></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">MODELLE &amp; UMGEBUNGEN</p><h3>Ursprungshypothesen</h3><p>Vergleiche Forschungsansätze und geologische Umgebungen auf getrennten Ebenen. Untersuche Befunde, Voraussetzungen und offene Probleme.</p></div>
+  <div class="ao-card-foot"><a href="05_hypothesen.html" hreflang="de" aria-label="Ursprungshypothesen öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-abiogenesis/blob/main/05_hypothesen.html" aria-label="Quellcode: Ursprungshypothesen">Source <span aria-hidden="true">↗</span></a></div>
 </article>
-<article class="abio-module">
-<div class="abio-module-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true"><rect x="49" y="24" width="162" height="73" rx="4" stroke="#86bdb3" stroke-width="2"/><path d="M63 41h94M63 55h63M63 69h107M63 83h80" stroke="#b0dad0" stroke-width="3"/><circle cx="190" cy="75" r="15" fill="#1c5b63" stroke="#9edbc6" stroke-width="2"/><path d="M182 75l6 6 12-15" stroke="#d1e4b4" stroke-width="3"/></svg></div>
-<div class="abio-module-body"><span class="abio-eyebrow">UNTERLABOR 06 / EVIDENZ</span><h3>Was wissen wir wirklich?</h3><p>Trenne im Evidenzlabor Beobachtungen, konkrete Laborexperimente, Interpretationen und ungelöste Fragen.</p></div>
-<div class="abio-module-foot"><a href="06_evidenzlabor.html">Originalstudien prüfen ↗</a><span class="abio-tag live">INTERAKTIV</span></div>
-</article>
-</div>
-</div>
+<article class="ao-card">
+  <div class="ao-card-meta"><span>LAB 06</span><span class="ao-tag">INTERAKTIV</span></div>
+  <div class="ao-card-art"><svg viewBox="0 0 260 120" fill="none" aria-hidden="true" focusable="false"><rect x="49" y="24" width="162" height="73" rx="0" stroke="currentColor" stroke-width="2" /><path d="M63 41h94M63 55h63M63 69h107M63 83h80" stroke="currentColor" stroke-width="3" /><circle cx="190" cy="75" r="15" fill="currentColor" stroke="currentColor" stroke-width="2" fill-opacity=".14" /><path d="M182 75l6 6 12-15" stroke="currentColor" stroke-width="3" /></svg></div>
+  <div class="ao-card-body"><p class="ao-eye">WISSENSCHAFTLICHE EVIDENZ</p><h3>Was wissen wir wirklich?</h3><p>Untersuche sechs Originalexperimente. Entscheide, welche Aussage durch den jeweiligen Befund gestützt wird, und vergleiche deine Antwort mit der Erklärung.</p></div>
+  <div class="ao-card-foot"><a href="06_evidenzlabor.html" hreflang="de" aria-label="Das Evidenzlabor öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ao-card-source" href="https://github.com/philippklinz/lab-abiogenesis/blob/main/06_evidenzlabor.html" aria-label="Quellcode: Evidenzlabor">Source <span aria-hidden="true">↗</span></a></div>
+</article></div>
+  </div>
 </section>
-<section class="abio-lower"><div class="abio-wrap">
-<div class="abio-section-title"><div><div class="abio-eyebrow">02 / WISSENSCHAFTLICHER ANSATZ</div><h2>Was ist gesichert – und was nicht?</h2></div></div>
-<div class="abio-columns">
-<div class="abio-info"><span class="abio-eyebrow">01 / EXPERIMENT</span><strong>Ein Mechanismus ist untersuchbar.</strong><p>Ein Molekül kann sich unter bestimmten Bedingungen bilden, eine Membran kann sich selbst organisieren. Das ist experimentell prüfbar.</p></div>
-<div class="abio-info"><span class="abio-eyebrow">02 / MODELL</span><strong>Mehrere Wege sind denkbar.</strong><p>RNA-zentrierte Systeme, frühe Stoffwechselnetzwerke und verschiedene Umgebungen werden untersucht. Sie sind nicht einfach austauschbare Antworten.</p></div>
-<div class="abio-info"><span class="abio-eyebrow">03 / OFFENE FRAGE</span><strong>Ein möglicher Weg ist kein Beweis.</strong><p>Niemand hat den tatsächlichen Übergang von unbelebter Chemie zum ersten lebenden System rekonstruiert.</p></div>
-</div>
-<div class="abio-references"><strong>Referenzen:</strong> <a href="https://astrobiology.nasa.gov/education/alp/how-did-life-first-emerge-on-earth/">NASA · Ursprung des Lebens</a> · <a href="https://astrobiology.nasa.gov/education/alp/first-cells-arise/">NASA · Erste Zellen</a>. Die gezeigten Illustrationen sind eigenständige Schemata, keine wissenschaftlichen Rekonstruktionen.</div>
-</div></section>
-<section class="abio-wrap abio-lower" style="padding-top:0">
-<div class="abio-section-title"><div><div class="abio-eyebrow">03 / WISSENSREISE</div><h2>Der Weg durch die Labore.</h2></div><p>Diese Verbindung ist eine Lernempfehlung, kein technischer Zwang und keine gesicherte historische Reihenfolge.</p></div>
-<div class="abio-columns">
-<div class="abio-info"><span class="abio-eyebrow">LAB 01 / VORHER</span><strong>Die frühe Erde</strong><p>Welche geologischen und atmosphärischen Umgebungen könnten präbiotische Chemie ermöglicht haben?</p><a href="https://philippklinz.github.io/lab-early-earth/">LAB 01 öffnen ↗</a></div>
-<div class="abio-info"><span class="abio-eyebrow">LAB 02 / HIER</span><strong>Abiogenese</strong><p>Wie könnten Bausteine, chemische Netzwerke, Kompartimente und Information zusammenspielen?</p></div>
-<div class="abio-info"><span class="abio-eyebrow">LAB 03 / WEITER</span><strong>Molekularbiologie</strong><p>Wie funktionieren DNA, RNA und die Weitergabe genetischer Information in heutigen lebenden Systemen?</p><a href="https://philippklinz.github.io/lab-molecular-biology/">LAB 03 öffnen ↗</a></div>
-</div>
+<section class="ao-section ao-journeys" id="grundlagen" data-theme="dark" aria-labelledby="context-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">02 / WISSENSCHAFTLICHER ANSATZ</p><h2 id="context-title">Belege, Modelle und offene Fragen<span class="ao-period">.</span></h2></div><p>Das Labor unterscheidet experimentelle Befunde, vereinfachte Lehrmodelle und die offene historische Frage.</p></div>
+    <div class="ao-plain-grid">
+      <div class="ao-plain"><span class="ao-eye">EXPERIMENT</span><h3>Ein Mechanismus ist untersuchbar</h3><p>Ein Molekül kann sich unter bestimmten Bedingungen bilden, eine Membran kann sich selbst organisieren. Solche Teilmechanismen sind experimentell prüfbar.</p></div>
+      <div class="ao-plain"><span class="ao-eye">MODELL</span><h3>Mehrere Wege sind denkbar</h3><p>RNA-zentrierte Systeme, frühe Stoffwechselnetzwerke und verschiedene Umgebungen werden untersucht. Sie sind nicht einfach austauschbare Antworten.</p></div>
+      <div class="ao-plain"><span class="ao-eye">OFFENE FRAGE</span><h3>Ein möglicher Weg ist kein Beweis</h3><p>Ein gelungener Einzelschritt im Labor zeigt nicht, wie der tatsächliche Übergang von unbelebter Chemie zum ersten lebenden System verlief.</p></div>
+    </div>
+    <p class="ao-scientific">Referenzen: <a href="https://astrobiology.nasa.gov/education/alp/how-did-life-first-emerge-on-earth/">NASA · Ursprung des Lebens</a> · <a href="https://astrobiology.nasa.gov/education/alp/first-cells-arise/">NASA · Erste Zellen</a>. Die Illustrationen sind eigenständige Schemata, keine wissenschaftlichen Rekonstruktionen. Die Unterlabore verlinken ihre jeweiligen Originalstudien.</p>
+  </div>
 </section>
-</main>
-<footer class="abio-footer"><div class="abio-wrap abio-footer-inner"><span>LEARNING LAB 02 · ABIOGENESE<br>STATIC BY DESIGN · OPEN ACCESS · NO ACCOUNTS · NO TRACKING</span><span><a href="https://philippklinz.github.io/modern-objectivity-style/">Modern Objectivity ↗</a> · <a href="https://github.com/philippklinz/lab-abiogenesis">GitHub ↗</a> · <a href="LICENSE">GPL v2.0</a></span></div></footer>
+<section class="ao-section" aria-labelledby="more-title">
+  <div class="ao-wrap">
+    <div class="ao-section-heading"><div><p class="ao-eye">03 / WEITERFORSCHEN</p><h2 id="more-title">Der Weg durch die Labore<span class="ao-period">.</span></h2></div><p>Diese Verbindungen sind eine optionale Lernempfehlung. Sie legen keine gesicherte historische Reihenfolge fest.</p></div>
+    <div class="ao-related">
+      <a href="https://philippklinz.github.io/lab-early-earth/" hreflang="de"><span class="ao-eye">LAB 01 / DIE FRÜHE ERDE</span><strong>Welche Umgebung bot die frühe Erde?</strong><span>Welche geologischen und atmosphärischen Umgebungen könnten präbiotische Chemie ermöglicht haben?</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+      <a href="https://philippklinz.github.io/lab-molecular-biology/" hreflang="de"><span class="ao-eye">LAB 03 / MOLEKULARBIOLOGIE</span><strong>Wie funktioniert Information heute?</strong><span>Erkunde DNA, RNA und die Weitergabe genetischer Information in heutigen lebenden Systemen.</span><span class="ao-related-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+</main><footer class="ao-footer" data-theme="dark">
+  <div class="ao-wrap ao-footer-inner">
+    <p class="ao-footer-signature"><span>STATIC BY DESIGN · OPEN ACCESS · OPEN SOURCE</span><br><span>NO ACCOUNTS · NO TRACKING</span></p>
+    <nav class="ao-footer-links" aria-label="Weiterführende Links">
+      <a href="https://philipp-klinz.net/learning-labs/">Alle Learning Labs <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/philippklinz/lab-abiogenesis">Source <span aria-hidden="true">↗</span></a>
+      <a href="https://philipp-klinz.net/modern-objectivity-style/">Modern Objectivity <span aria-hidden="true">↗</span></a>
+      <a href="LICENSE">GPL v2.0</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

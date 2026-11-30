@@ -14,7 +14,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
-const pages = readdirSync(root).filter(name => name === 'index.html' || /^\d{2}_[\w-]+\.html$/.test(name));
+const pages = readdirSync(root).filter(name => ['index.html','en.html'].includes(name) || /^\d{2}_[\w-]+\.html$/.test(name));
 const widths = [320, 360, 375, 390, 480, 650, 768, 850, 1024, 1180, 1440, 1600];
 const failures = [];
 if (pages.length < 2) throw new Error('Expected index.html and at least one sublab.');
